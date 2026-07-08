@@ -1,0 +1,3 @@
+day1:python variables
+day2: python main sets tuple and dictonary
+day3 main loop karenga ye plan ha hamarah

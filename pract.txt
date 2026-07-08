@@ -1,0 +1,4 @@
+Hi everyone
+We are learning file input and its output
+Using Python 
+I like programming in Python
